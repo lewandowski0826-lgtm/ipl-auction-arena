@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    -webkit-tap-highlight-color: transparent;
+  }
+  body {
+    @apply bg-night-950 font-body text-slate-200 antialiased;
+    background-color: #05080f;
+    background-image:
+      radial-gradient(ellipse 90% 50% at 50% -8%, rgba(230, 189, 78, 0.12), transparent 62%),
+      radial-gradient(ellipse 60% 40% at 85% 110%, rgba(45, 212, 191, 0.06), transparent 60%),
+      radial-gradient(ellipse 50% 35% at 8% 100%, rgba(224, 69, 94, 0.05), transparent 60%);
+    background-attachment: fixed;
+  }
+  ::selection {
+    @apply bg-gold-500/40 text-white;
+  }
+}
+
+@layer utilities {
+  .text-gradient-gold {
+    @apply bg-clip-text text-transparent;
+    background-image: linear-gradient(120deg, #f7e6b0 0%, #e6bd4e 45%, #b8821c 100%);
+  }
+  .glass-panel {
+    background: linear-gradient(160deg, rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0.015));
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    backdrop-filter: blur(14px);
+  }
+  .field-noise {
+    background-image:
+      repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.025) 0 1px, transparent 1px 56px);
+  }
+}
+
+/* Subtle scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #0a0f1c;
+}
+::-webkit-scrollbar-thumb {
+  background: #253553;
+  border-radius: 8px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #334868;
+}
